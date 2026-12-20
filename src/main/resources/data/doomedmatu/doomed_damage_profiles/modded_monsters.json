@@ -1,0 +1,20 @@
+{
+  "profiles": [
+    {
+      "id": "doomedmobscompat_spider_overhaul_cactus_spine",
+      "priority": 110,
+      "damage_types": [
+        "spider_overhaul:cactus_spine"
+      ],
+      "mechanism": "projectile"
+    },
+    {
+      "id": "doomedmobscompat_cave_dweller_strike",
+      "priority": 110,
+      "damage_types": [
+        "cave_dweller:dweller_attack"
+      ],
+      "mechanism": "blunt"
+    }
+  ]
+}

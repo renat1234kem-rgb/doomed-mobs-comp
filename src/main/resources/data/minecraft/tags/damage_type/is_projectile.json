@@ -1,0 +1,6 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "spider_overhaul:cactus_spine", "required": false }
+  ]
+}
