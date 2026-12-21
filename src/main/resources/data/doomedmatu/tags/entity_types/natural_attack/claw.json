@@ -1,0 +1,13 @@
+{
+  "replace": false,
+  "values": [
+    { "id": "cave_dweller:cave_dweller", "required": false },
+    { "id": "nwmdmobs:bael", "required": false },
+    { "id": "nwmdmobs:mannequin", "required": false },
+    { "id": "nwmdmobs:furfour", "required": false },
+    { "id": "nwmdmobs:guest", "required": false },
+    { "id": "nwmdmobs:cursedsoul", "required": false },
+    { "id": "nwmdmobs:flare", "required": false },
+    { "id": "psycho:murder_chase", "required": false }
+  ]
+}

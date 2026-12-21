@@ -11,6 +11,7 @@
     { "id": "spider_overhaul:taiga_spider", "required": false },
     { "id": "spider_overhaul:birch_spider", "required": false },
     { "id": "spider_overhaul:savanna_spider", "required": false },
-    { "id": "spider_overhaul:swamp_spider", "required": false }
+    { "id": "spider_overhaul:swamp_spider", "required": false },
+    { "id": "nwmdmobs:sleazeball", "required": false }
   ]
 }

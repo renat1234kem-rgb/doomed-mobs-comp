@@ -3,18 +3,29 @@
     {
       "id": "doomedmobscompat_spider_overhaul_cactus_spine",
       "priority": 110,
-      "damage_types": [
-        "spider_overhaul:cactus_spine"
-      ],
+      "damage_types": [ "spider_overhaul:cactus_spine" ],
       "mechanism": "projectile"
     },
     {
       "id": "doomedmobscompat_cave_dweller_strike",
       "priority": 110,
-      "damage_types": [
-        "cave_dweller:dweller_attack"
-      ],
-      "mechanism": "blunt"
+      "damage_types": [ "cave_dweller:dweller_attack" ],
+      "mechanism": "sharp",
+      "attack_morphology": "claw"
+    },
+    {
+      "id": "doomedmobscompat_sleazeball_bite",
+      "priority": 110,
+      "damage_types": [ "nwmdmobs:sleazeball_bite" ],
+      "mechanism": "sharp",
+      "attack_morphology": "bite"
+    },
+    {
+      "id": "doomedmobscompat_cursed_soul_pierce",
+      "priority": 110,
+      "damage_types": [ "nwmdmobs:cursed_soul_pierce" ],
+      "mechanism": "piercing",
+      "attack_morphology": "piercing_tool"
     }
   ]
 }
