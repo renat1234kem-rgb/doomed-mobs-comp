@@ -12,6 +12,8 @@ public final class CompatConfig {
 
     public static final ForgeConfigSpec.BooleanValue PROXY_ENABLED;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> PROXY_ENTITIES;
+    public static final ForgeConfigSpec.BooleanValue BULLET_ENABLED;
+    public static final ForgeConfigSpec.ConfigValue<List<? extends String>> BULLET_ENTITIES;
     public static final ForgeConfigSpec.BooleanValue BOOST_ENABLED;
     public static final ForgeConfigSpec.BooleanValue BOOST_ONLY_DOOMED;
     public static final ForgeConfigSpec.ConfigValue<List<? extends String>> BOOST_ENTRIES;
@@ -27,6 +29,17 @@ public final class CompatConfig {
         PROXY_ENTITIES = b.comment("Entity IDs that get the cutting weapon when their main hand is empty")
                 .defineListAllowEmpty("entities",
                         List.of("psycho:murder_chase", "nwmdmobs:flare", "nwmdmobs:cursedsoul"),
+                        o -> o instanceof String);
+        b.pop();
+
+        b.comment("Projectiles that extend AbstractArrow are treated by Doomed as arrows (an arrow stays in the body).",
+                "Listed projectile entities are processed as bullets instead: gunshot wound, bullet fragment or exit wound,",
+                "and the hit location is taken from the shooter's aim line.")
+                .push("projectile_as_bullet");
+        BULLET_ENABLED = b.define("enabled", true);
+        BULLET_ENTITIES = b.comment("Projectile entity IDs to process as bullets")
+                .defineListAllowEmpty("entities",
+                        List.of("nwmdmobs:pyrrha_bullet", "psycho:thrown_knife"),
                         o -> o instanceof String);
         b.pop();
 
@@ -51,6 +64,16 @@ public final class CompatConfig {
     public static Set<String> proxyEntities() {
         Set<String> out = new HashSet<>();
         for (Object o : PROXY_ENTITIES.get()) {
+            if (o instanceof String s) {
+                out.add(s.trim());
+            }
+        }
+        return out;
+    }
+
+    public static Set<String> bulletEntities() {
+        Set<String> out = new HashSet<>();
+        for (Object o : BULLET_ENTITIES.get()) {
             if (o instanceof String s) {
                 out.add(s.trim());
             }
